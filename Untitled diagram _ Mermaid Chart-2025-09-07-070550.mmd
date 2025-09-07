@@ -1,0 +1,28 @@
+flowchart TD
+ subgraph InputSpace["Input Space"]
+        A["Point Cloud x"]
+  end
+ subgraph OutputSpace["Output Space"]
+        B["Vector Field $$f(x)$$"]
+  end
+ subgraph InputSpaceTransformed["Transformed Input Space"]
+        A_T["Rotated Point Cloud $$\rho_g x$$"]
+  end
+ subgraph OutputSpaceTransformed["Transformed Output Space"]
+        B_T["Rotated Vector Field $$\rho_g f(x)$$"]
+  end
+    A -- Input --> B
+    A -- Group Action $$\rho_g$$ --> A_T
+    B -- Group Action $$\rho_g$$ --> B_T
+    A_T -- Input --> B_T
+
+    style InputSpace fill:#C8E6C9,stroke:#333,stroke-width:2px
+    style OutputSpace fill:#BBDEFB,stroke:#333,stroke-width:2px
+    style InputSpaceTransformed fill:#FFF9C4,stroke:#333,stroke-width:2px
+    style OutputSpaceTransformed fill:#C8E6C9,stroke:#333,stroke-width:2px
+    linkStyle 0 stroke:#FFD600,fill:none
+    linkStyle 1 stroke:#00C853,fill:none
+    linkStyle 2 stroke:#00C853,fill:none
+    linkStyle 3 stroke:#FFD600,fill:none
+
+
